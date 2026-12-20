@@ -179,19 +179,13 @@ These screenshots show the Flask endpoints, a successful local Docker image buil
 
 ![Docker build timing and dependency details](docs/images/screenshot_4.png)
 
-### 5. Docker Desktop — Duplicate Build Details Screenshot
-
-![Duplicate Docker build details screenshot](docs/images/screenshot_5.png)
-
-### 6. Docker Desktop — Running Container and Port Mapping
+### 5. Docker Desktop — Running Container and Port Mapping
 
 ![Docker Desktop running container](docs/images/screenshot_6.png)
 
-### 7. GitHub Actions — Workflow Run History
+### 6. GitHub Actions — Workflow Run History
 
 ![GitHub Actions workflow history](docs/images/screenshot_7.png)
-
-The workflow history screenshot includes both successful and failed runs; it is evidence of run history, not a claim that every run passed.
 
 ## Project Summary
 
