@@ -161,7 +161,7 @@ Once the EC2 instance, GitHub Actions workflow, and required repository secrets 
 
 ## Project Screenshots
 
-These screenshots document the project setup, Flask endpoints, Docker build and container, and workflow history.
+These screenshots show the Flask endpoints, a successful local Docker image build, the Docker build details, a running container, and GitHub Actions workflow history. Screenshots 4 and 5 are two uploads of the same Docker build details screen.
 
 ### 1. Flask Application — Root Endpoint
 
@@ -171,25 +171,27 @@ These screenshots document the project setup, Flask endpoints, Docker build and 
 
 ![Flask health endpoint](docs/images/screenshot_2.png)
 
-### 3. Docker Build
+### 3. Docker Desktop — Completed Image Build
 
-![Docker build screenshot](docs/images/screenshot_3.png)
+![Docker Desktop completed image build](docs/images/screenshot_3.png)
 
-### 4. Docker Container
+### 4. Docker Desktop — Build Timing and Dependency Details
 
-![Docker container screenshot](docs/images/screenshot_4.png)
+![Docker build timing and dependency details](docs/images/screenshot_4.png)
 
-### 5. GitHub Actions Workflow
+### 5. Docker Desktop — Duplicate Build Details Screenshot
 
-![GitHub Actions workflow screenshot](docs/images/screenshot_5.png)
+![Duplicate Docker build details screenshot](docs/images/screenshot_5.png)
 
-### 6. Deployment / Project Screenshot
+### 6. Docker Desktop — Running Container and Port Mapping
 
-![Project screenshot 6](docs/images/screenshot_6.png)
+![Docker Desktop running container](docs/images/screenshot_6.png)
 
-### 7. Additional Project Screenshot
+### 7. GitHub Actions — Workflow Run History
 
-![Project screenshot 7](docs/images/screenshot_7.png)
+![GitHub Actions workflow history](docs/images/screenshot_7.png)
+
+The workflow history screenshot includes both successful and failed runs; it is evidence of run history, not a claim that every run passed.
 
 ## Project Summary
 
