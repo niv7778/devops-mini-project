@@ -159,6 +159,19 @@ Once the EC2 instance, GitHub Actions workflow, and required repository secrets 
 3. The workflow deploys the updated container to EC2.
 4. Access the application using the EC2 host and port `5001`.
 
+
+## Project Screenshots
+
+These screenshots show the application endpoints, local Docker build and container run, and the GitHub Actions workflow history.
+
+| Screenshot | What it shows |
+|---|---|
+| ![Flask home endpoint](docs/images/flask-home.png) | Flask home endpoint response |
+| ![Flask health endpoint](docs/images/flask-health.png) | Flask health endpoint response |
+| ![Docker build success](docs/images/docker-build-success.png) | Docker image build completed locally |
+| ![Docker container running](docs/images/docker-container-running.png) | Container running in Docker Desktop |
+| ![GitHub Actions workflow history](docs/images/github-actions-history.png) | Workflow history, including earlier successful runs and more recent failed runs |
+
 ## Project Summary
 
 A push-triggered CI/CD deployment pipeline for a Flask application, using GitHub Actions, SSH, Docker, and AWS EC2, with EC2 CPU utilization monitoring through CloudWatch.
