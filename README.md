@@ -4,14 +4,6 @@
   <strong>Automated Flask deployment to AWS EC2 using GitHub Actions, Docker, and CloudWatch</strong>
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3.11-blue?logo=python" alt="Python 3.11" />
-  <img src="https://img.shields.io/badge/Flask-Web%20App-black?logo=flask" alt="Flask" />
-  <img src="https://img.shields.io/badge/Docker-Containerized-2496ED?logo=docker" alt="Docker" />
-  <img src="https://img.shields.io/badge/GitHub%20Actions-CI%2FCD-2088FF?logo=githubactions" alt="GitHub Actions CI/CD" />
-  <img src="https://img.shields.io/badge/AWS-EC2%20%7C%20CloudWatch-orange?logo=amazonaws" alt="AWS EC2 and CloudWatch" />
-</p>
-
 ## Overview
 
 This project demonstrates an automated **Continuous Integration and Continuous Deployment (CI/CD)** workflow for a lightweight Flask web application. A push to the `main` branch triggers GitHub Actions, which connects to an AWS EC2 instance over SSH, pulls the latest source code, builds a Docker image, and replaces the running application container.
@@ -90,7 +82,6 @@ The GitHub Actions workflow in `.github/workflows/docker-build.yml` runs on push
 6. The previous container is stopped and removed.
 7. A new container starts with port mapping `5001:5000`.
 
-> **Note:** This workflow replaces the running container during deployment. It is a learning/demo setup and does not implement zero-downtime rollout or automatic rollback.
 
 ## AWS CloudWatch Monitoring
 
