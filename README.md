@@ -166,11 +166,11 @@ These screenshots show the application endpoints, local Docker build and contain
 
 | Screenshot | What it shows |
 |---|---|
-| ![Flask home endpoint](docs/images/flask-home.png) | Flask home endpoint response |
-| ![Flask health endpoint](docs/images/flask-health.png) | Flask health endpoint response |
-| ![Docker build success](docs/images/docker-build-success.png) | Docker image build completed locally |
-| ![Docker container running](docs/images/docker-container-running.png) | Container running in Docker Desktop |
-| ![GitHub Actions workflow history](docs/images/github-actions-history.png) | Workflow history, including earlier successful runs and more recent failed runs |
+| ![Flask home endpoint](docs/images/flask-root-endpoint.png) | Flask home endpoint response |
+| ![Flask health endpoint](docs/images/flask-health-endpoint.png) | Flask health endpoint response |
+| ![Docker build success](docs/images/docker-build-details.png) | Docker image build completed locally |
+| ![Docker container running](docs/images/docker-container.png) | Container running in Docker Desktop |
+| ![GitHub Actions workflow history](docs/images/github-actions-runs.png) | Workflow history, including earlier successful runs and more recent failed runs |
 
 ## Project Summary
 
