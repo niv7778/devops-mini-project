@@ -159,18 +159,37 @@ Once the EC2 instance, GitHub Actions workflow, and required repository secrets 
 3. The workflow deploys the updated container to EC2.
 4. Access the application using the EC2 host and port `5001`.
 
-
 ## Project Screenshots
 
-These screenshots show the application endpoints, local Docker build and container run, and the GitHub Actions workflow history.
+These screenshots document the project setup, Flask endpoints, Docker build and container, and workflow history.
 
-| Screenshot | What it shows |
-|---|---|
-| ![Flask home endpoint](docs/images/flask-root-endpoint.png) | Flask home endpoint response |
-| ![Flask health endpoint](docs/images/flask-health-endpoint.png) | Flask health endpoint response |
-| ![Docker build success](docs/images/docker-build-details.png) | Docker image build completed locally |
-| ![Docker container running](docs/images/docker-container.png) | Container running in Docker Desktop |
-| ![GitHub Actions workflow history](docs/images/github-actions-runs.png) | Workflow history, including earlier successful runs and more recent failed runs |
+### 1. Flask Application — Root Endpoint
+
+![Flask root endpoint](docs/images/screenshot_1.png)
+
+### 2. Flask Application — Health Endpoint
+
+![Flask health endpoint](docs/images/screenshot_2.png)
+
+### 3. Docker Build
+
+![Docker build screenshot](docs/images/screenshot_3.png)
+
+### 4. Docker Container
+
+![Docker container screenshot](docs/images/screenshot_4.png)
+
+### 5. GitHub Actions Workflow
+
+![GitHub Actions workflow screenshot](docs/images/screenshot_5.png)
+
+### 6. Deployment / Project Screenshot
+
+![Project screenshot 6](docs/images/screenshot_6.png)
+
+### 7. Additional Project Screenshot
+
+![Project screenshot 7](docs/images/screenshot_7.png)
 
 ## Project Summary
 
